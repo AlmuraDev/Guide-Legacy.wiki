@@ -5,5 +5,5 @@
     last-contributor: "mcsnetworks"
     contents:
         "Hello and Welcome to Guide!
-        "\n\nSelect a page from the upper right to view the information"
+        \n\nSelect a page from the upper right to view the information"
     
