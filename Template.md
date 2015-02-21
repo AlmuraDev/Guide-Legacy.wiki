@@ -1,7 +1,7 @@
     name: "Introduction"
-    created: 1-19-2015
+    created: 1/19/2015
     author: "NinjaZidane"
-    last-modified: 1-19-2015
+    last-modified: 1/19/2015
     last-contributor: "mcsnetworks"
     contents:
         "Hello and Welcome to Guide!
