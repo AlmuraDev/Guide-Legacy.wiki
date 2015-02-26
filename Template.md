@@ -5,7 +5,4 @@
     last-contributor: "NinjaZidane"
     contents: |-
         Hello and Welcome to &6Guide&r!
-        
-        
-        Select a page from the upper right to view the &9&ninformation&r.
     
