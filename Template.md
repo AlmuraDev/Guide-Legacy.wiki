@@ -1,4 +1,5 @@
-    name: "Introduction"
+    index: 0
+    title: "Introduction"
     created: 1/19/2015
     author: "NinjaZidane"
     last-modified: 1/19/2015
